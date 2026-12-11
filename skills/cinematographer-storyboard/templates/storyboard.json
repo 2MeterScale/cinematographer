@@ -1,0 +1,16 @@
+{
+  "title": "<shot name> — <one line of what happens>",
+  "aspect": 1.43,
+  "fps": 24,
+  "cuts": [
+    {
+      "cut": "C-1",
+      "duration_s": 2.0,
+      "size": "LS",
+      "camera": "カット頭から T.U.（距離 a→b）手持ち / FIX / PAN → / Follow",
+      "action": "誰が・何を・どう。ショットの狙い。開始と終了の姿勢。",
+      "sound": "環境音、SE、セリフ。音楽の有無。",
+      "picture": "<line x1='0' y1='28' x2='100' y2='28'/><circle cx='50' cy='40' r='4'/><path d='M50 44 l0 18'/>"
+    }
+  ]
+}

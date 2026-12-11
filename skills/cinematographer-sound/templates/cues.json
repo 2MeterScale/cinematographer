@@ -1,0 +1,15 @@
+{
+ "_doc": "mudflat_turn: 24 fps, 120 frames. Picture timing from shots/mudflat_turn.json: camera push 0-5 s, head begins to turn at 2.05 s, body turns 2.4-4.1 s (smoothstep), hold to 5.0 s. Step frames are where the weight shifts in the turn.",
+ "fps": 24,
+ "bpm": 60,
+ "total": 120,
+ "acts": {"approach": {"from": 0, "dur": 49}, "turn": {"from": 49, "dur": 50}, "hold": {"from": 99, "dur": 21}},
+ "cue": {"headStart": 49, "bodyStart": 58, "step1": 66, "step2": 84, "bodyEnd": 98, "end": 120},
+ "events": [
+  {"f": 49, "kind": "cloth", "weight": 0.5, "pan": 0.0, "dur": 14, "id": "turn:cloth:head"},
+  {"f": 60, "kind": "cloth", "weight": 0.8, "pan": 0.0, "dur": 30, "id": "turn:cloth:body"},
+  {"f": 66, "kind": "step", "weight": 1.0, "pan": 0.03, "id": "turn:step:1", "variant": "mud"},
+  {"f": 84, "kind": "step", "weight": 0.8, "pan": -0.03, "id": "turn:step:2", "variant": "mud"},
+  {"f": 96, "kind": "step", "weight": 0.4, "pan": 0.0, "id": "turn:step:settle", "variant": "light"}
+ ]
+}

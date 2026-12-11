@@ -1,0 +1,114 @@
+{
+  "name": "mudflat_turn",
+  "duration_s": 5.0,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1342
+  ],
+  "camera": {
+    "sensor": "imax_1570",
+    "focal_mm": 50,
+    "f_number": 2.8,
+    "focus_target": "person",
+    "shutter_angle_deg": 180,
+    "start": {
+      "position": [
+        0.6,
+        -13.0,
+        1.45
+      ],
+      "look_at": [
+        0.0,
+        0.0,
+        0.95
+      ]
+    },
+    "end": {
+      "position": [
+        0.4,
+        -9.5,
+        1.4
+      ],
+      "look_at": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "handheld": {
+      "amplitude_m": 0.012,
+      "amplitude_deg": 0.12,
+      "frequency_hz": 0.45
+    }
+  },
+  "light": {
+    "hdri": "assets/hdri/overcast_soil_puresky_4k.hdr",
+    "strength": 1.0,
+    "rotation_deg": 40,
+    "key_fill_ratio": 2.0
+  },
+  "atmosphere": {
+    "strength": 0.9,
+    "gamma": 1.4,
+    "props": [
+      {
+        "type": "stakes",
+        "start": [
+          -14,
+          35,
+          0
+        ],
+        "end": [
+          -30,
+          70,
+          0
+        ],
+        "count": 14
+      },
+      {
+        "type": "stakes",
+        "start": [
+          22,
+          60,
+          0
+        ],
+        "end": [
+          40,
+          95,
+          0
+        ],
+        "count": 12
+      },
+      {
+        "type": "sandbar",
+        "center": [
+          -250,
+          900
+        ],
+        "length_m": 700,
+        "width_m": 60
+      }
+    ]
+  },
+  "subject": {
+    "model": "assets/rain/Rain v3.3/rain_v3.2.blend",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "facing_deg": 0,
+    "turn": {
+      "start_s": 2.4,
+      "end_s": 4.1,
+      "angle_deg": 150
+    }
+  },
+  "render": {
+    "samples": 64,
+    "denoise": true,
+    "device": "GPU",
+    "time_budget_min": 25
+  }
+}
