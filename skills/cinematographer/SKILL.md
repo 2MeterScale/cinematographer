@@ -2,6 +2,7 @@
 name: cinematographer
 description: "Use when asked to make a short cinematic shot or film clip from code, to turn a Blender white-model (gray-box, clay, previs, blockout) into finished footage with a video model such as Seedance through Runway, to imitate a director's or cinematographer's style (Nolan, van Hoytema, IMAX, 65mm), or when a generated or rendered shot looks like a game or an advert (teal and orange, lens flare, rim light, bloom, a face that drifts). Entry point: order and cross-department rules. 映画のような短いショット、ワンカット、白模型（ホワイトモデル、プレビズ）から実写風の映像、ノーラン風、IMAX 風、生成映像がゲームや広告に見える時の入口。"
 license: MIT
+compatibility: "Needs paid Runway credits (Seedance video; image generation for look frames); Blender 4.1+ with a GPU (Metal or CUDA); Python 3 with NumPy and Pillow; ffmpeg for finishing."
 metadata:
   family: cinematographer
 ---
