@@ -47,7 +47,7 @@ JSON の読み方（迷いやすい所）:
 3. **場面を組んで一枚試す。** `blender -b --python scripts/blender_build.py -- shots/x.json renders/x --frame 60 --samples 32 --scale 50`
    出力の `BUILD {...}` を読む: GPU 名、被写体の向き（`nose_dir`）、無効なシェーダー接続があれば例外で止まる。
 4. **現像して見る。** `python3 scripts/develop.py renders/x/frames renders/x/dev --grain 0` で粒子なしの画を見る。
-   見方は画を見る手順（縮小、グレースケール、参照写真と並べる）。直すのは JSON と素材で、現像で誤魔化さない。
+   見方は画を見る手順（小さく縮める、グレースケールにして明暗の構造を見る、同じ場所の参照写真と並べる。止め絵だけで判じず、連番の一覧画も見る）。直すのは JSON と素材で、現像で誤魔化さない。
 5. **本番。** `--render` で全フレーム。`render.time_budget_min` を超えるならサンプル数か解像度を下げる。
 6. **音。** `out/cues.json` を JSON の時刻から書く（例: `templates/cues.json`。振り返りなら衣擦れ 2 点と足の重心移動 3 点）。
    実録音の手順で素材、設計、QA。静かな屋外の一本なら音楽なし、−20 LUFS を目標にする（広告の −14 ではない）。

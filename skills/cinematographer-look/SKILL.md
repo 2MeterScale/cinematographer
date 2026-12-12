@@ -8,7 +8,7 @@ metadata:
 
 # ルック: 基準画と見た目の言葉
 
-> 同梱: `references/baseline.md`（スキルなしの試行で起きた見た目の失敗）。様式の数値は `cinematographer-direction` の `cinematographer-direction` の `references/nolan.md`。
+> 同梱: `references/baseline.md`（スキルなしの試行で起きた見た目の失敗）。様式の数値は `cinematographer-direction` の `references/nolan.md`。
 
 | | |
 |---|---|

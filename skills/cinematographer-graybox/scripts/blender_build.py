@@ -19,8 +19,14 @@ from mathutils import Vector
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "cinematographer-camera" / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "cinematographer-acting" / "scripts"))
-from camera import SENSORS  # noqa: E402
-from shot_spec import Shot, load_shot  # noqa: E402
+try:
+    from camera import SENSORS  # noqa: E402
+    from shot_spec import Shot, load_shot  # noqa: E402
+except ImportError as exc:
+    raise SystemExit(
+        f"{exc}: install cinematographer-camera and cinematographer-acting "
+        "in the same skills/ folder as cinematographer-graybox"
+    ) from exc
 
 GROUND_SIZE_M = 6000.0
 GROUND_TEXTURE_TILE_M = 2.0

@@ -22,7 +22,7 @@ metadata:
 ## 手順
 1. 4:3 から 1.43:1 を中央で切り出し、24 fps にそろえる（1440×1080 なら 1440×1006 になる）:
    `ffmpeg -i <take>.mp4 -vf "crop=iw:trunc(iw/1.43/2)*2,fps=24" -an -c:v libx264 -crf 16 -pix_fmt yuv420p out/film.mp4`
-2. 手順 1 の mp4 に ffmpeg で音を載せる（実録音の手順に結合の道具があればそれでもよい）。
+2. 手順 1 の mp4 に ffmpeg で音を載せる: `ffmpeg -i out/film.mp4 -i out/audio/soundtrack.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest out/film_sound.mp4`（連番から作るなら `scripts/assemble.py`）。
    `python3 scripts/assemble.py <png_dir> out/film.mp4 --audio out/audio/soundtrack.wav` は PNG の連番をそのまま mp4 にする道具で、
    切り出しはしない。白模型の確認用の動画などに使う。
 3. クレジットを更新する: Rain（CC BY）、CMU のモーキャプ、Freesound の録音、生成モデルの表記。

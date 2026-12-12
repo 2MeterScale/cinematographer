@@ -19,7 +19,12 @@ from mathutils import Matrix, Quaternion, Vector
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "cinematographer-camera" / "scripts"))
 from retarget_math import CMU_TO_RAIN, align_rotation, clip_frame_for_time  # noqa: E402
-from shot_spec import MotionSpec, Shot  # noqa: E402
+try:
+    from shot_spec import MotionSpec, Shot  # noqa: E402
+except ImportError as exc:
+    raise SystemExit(
+        f"{exc}: install cinematographer-camera in the same skills/ folder as cinematographer-acting"
+    ) from exc
 
 IKFK_BONE = "Properties_IKFK"
 IKFK_OFF = ("ik_spine", "ik_arm_left", "ik_arm_right", "ik_leg_left", "ik_leg_right")

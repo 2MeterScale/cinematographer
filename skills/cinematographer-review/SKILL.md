@@ -22,7 +22,7 @@ metadata:
 生成をそのまま納品しない。動いたことは検査ではない。
 
 ## 手順
-1. 生成したテイクを連番に書き出し、`python3 scripts/contact_sheet.py <png_dir> <out.png>` で白模型と生成の一覧画を作って並べる。
+1. 生成したテイクを連番 PNG に書き出す。白模型と生成のそれぞれに `python3 scripts/contact_sheet.py <png_dir> <out.png> --every 12` を掛け、二枚の一覧画を同じ位置のコマどうしで見比べる。
 2. 一覧画を見て、下の項目を一つずつ判定する。
 3. 不合格があれば、表の「戻る要素」を左から順に試す。一度に変えるのは一つだけ。次のテイクは `cinematographer-generation` の予算の中で出す。
 
@@ -36,6 +36,8 @@ metadata:
 | 白模型の名残 | 灰色の面や粘土の質感が残っていない | `cinematographer-prompt`（基準画の役割、Only change its look） |
 | 様式 | リムライト、ティール＆オレンジ、フレア、ブルームがない | `cinematographer-look`（数値と現象の言葉に直す） |
 | 構図 | 主題が 1.43:1 の枠の中 | `cinematographer-camera` |
+
+用語: Preserve の一文 = プロンプトに入れる「地平線とカメラの軌跡を保つ」文（`cinematographer-prompt`）。edit / 参照モード = 白模型動画の渡し方（`cinematographer-generation` の表）。Only change its look = 基準画の見た目だけを変える指示（同 `cinematographer-prompt`）。
 
 タイミングを測る道具はまだ同梱していない。必要になった時に作る。ずれていればキューをずらす。
 方法は、白模型と生成のフレーム差分（動きの量）の曲線の相互相関。それまでは一覧画の同じコマを見比べる。
