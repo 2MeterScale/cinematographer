@@ -1,6 +1,10 @@
 ---
 name: cinematographer-camera
-description: Use when choosing or checking camera numbers for a shot: format and aspect (IMAX 1.43:1), focal length, T-stop, focus distance, depth of field, start and end camera positions, handheld, or when a shot spec JSON must be written and validated.
+description: "Use when choosing or checking camera numbers for a shot: format and aspect (IMAX 1.43:1), focal length, T-stop, focus distance, depth of field, start and end camera positions, handheld, or when a shot spec JSON must be written and validated. 撮影: 画角、焦点距離、絞り、被写界深度、ショット JSON。"
+license: MIT
+compatibility: "Python 3 with NumPy; run scripts from the skill folder"
+metadata:
+  family: cinematographer
 ---
 
 # 撮影: カメラの数値

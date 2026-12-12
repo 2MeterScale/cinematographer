@@ -1,6 +1,9 @@
 ---
 name: cinematographer-generation
-description: Use when about to spend credits sending a gray-box video and reference image to a video model: choosing mode, resolution, number of takes and budget, getting approval for the cost, uploading, polling and recording each take with its settings.
+description: "Use when about to spend credits sending a gray-box video and reference image to a video model: choosing mode, resolution, number of takes and budget, getting approval for the cost, uploading, polling and recording each take with its settings. 生成・制作進行: 課金の前の承認、モード、解像度、テイクの記録。"
+license: MIT
+metadata:
+  family: cinematographer
 ---
 
 # 生成・制作進行: 送る、払う、記録する
@@ -32,7 +35,7 @@ description: Use when about to spend credits sending a gray-box video and refere
 
 - Seedance では start/end フレームと参照画像・参照動画を同時に使えない。白模型を使うなら基準画は `referenceImages` で渡す。
 - `generate_video` の出力はそのまま `referenceVideo` に使えない。再利用するなら `init_upload` で上げ直す。
-- 生成の音は使わない: `generateAudio: false`。音は real-sound。
+- 生成の音は使わない: `generateAudio: false`。音は `cinematographer-sound`。
 
 ## 費用（seedance-2.5、クレジット/秒、出力 | 入力動画）
 | 解像度 | 出力 | 入力 | 6 秒の一本 |

@@ -1,6 +1,9 @@
 ---
 name: cinematographer
-description: Use when asked to make a short cinematic shot or film clip from code, to turn a Blender white-model (gray-box, clay, previs, blockout) into finished footage with a video model such as Seedance through Runway, to imitate a director's or cinematographer's style (Nolan, van Hoytema, IMAX, 65mm), or when a generated or rendered shot looks like a game or an advert (teal and orange, lens flare, rim light, bloom, a face that drifts) instead of a photographed scene. Entry point: it holds the order and the cross-department rules, and points to the department skills.
+description: "Use when asked to make a short cinematic shot or film clip from code, to turn a Blender white-model (gray-box, clay, previs, blockout) into finished footage with a video model such as Seedance through Runway, to imitate a director's or cinematographer's style (Nolan, van Hoytema, IMAX, 65mm), or when a generated or rendered shot looks like a game or an advert (teal and orange, lens flare, rim light, bloom, a face that drifts). Entry point: order and cross-department rules. 映画のような短いショット、ワンカット、白模型（ホワイトモデル、プレビズ）から実写風の映像、ノーラン風、IMAX 風、生成映像がゲームや広告に見える時の入口。"
+license: MIT
+metadata:
+  family: cinematographer
 ---
 
 # Cinematographer
@@ -16,8 +19,21 @@ description: Use when asked to make a short cinematic shot or film clip from cod
 決めること、受け取るもの、渡すもの、完了の条件、手順、失敗が書いてある。その部門に来たらそのスキルを開き、
 渡すものを書き出してから次へ進む。部門のスキルは単独でも使える。
 
-**外部のスキル（同梱しない）:** 音は実録音のみを使う手順（`real-sound` 相当）と、聞いて確かめる道具（`earshot` 相当）。
+**外部のスキル（同梱しない）:** 音は実録音のみを使う手順と、音を聞いて確かめる解析の道具。
 Blender は Blender の一般の手順（シーン、アニメーション）。生成は、使う経路の `generate_video` の説明（モデル表、費用、制約）を毎回読む。
+
+## 用語（ここで一度だけ定義する）
+
+- **ショット:** 途切れない一本の映像。尺は数秒。**カット:** ショットの中の画面の切り替わりの単位。
+- **白模型（ホワイトモデル、gray-box、プレビズ）:** 形、芝居、カメラ、尺だけを持つ灰色の動画。光、色、質感は持たない。
+- **基準画:** 白模型の一フレームを実写の一枚に描き直した画。人物の服、髪、場所を固定する。動画モデルに渡す。
+- **Look の段落:** 見た目（光、質感、色、粒子）を現象の言葉で書いた一段落。プロンプトにそのまま置く。
+- **テイク:** 一回の生成で出た一本の動画。**キュー:** 音を置く時刻と種類の一行。
+- **ショット JSON（`shot.json`）:** 一ショットのカメラ、被写体、描画設定、生成設定を一つに書く仕様。雛形は `cinematographer-camera` の `templates/shot.json`。
+- **Rain:** Blender Studio が CC BY で公開している人物のリグ（骨組み）。芝居の部門が使う。**BUILD:** `blender_build.py` が最後に出す数値の報告の行。
+- **部門:** 下の表の一行ごとの仕事。部門ごとに一つのスキルがある。**承認:** 人（依頼主）に見せて、了解の返事をもらうこと。
+
+道具ごとの読み替え（サブエージェント、並列、入れ方）は `references/harnesses.md`。
 
 ## When to Use
 

@@ -1,6 +1,10 @@
 ---
 name: cinematographer-storyboard
-description: Use when a shot needs a storyboard before anything is built, drawn or generated: splitting a shot into cuts with composition, acting, camera move, sound and seconds, and producing a Japanese-anime-style storyboard sheet (SVG) from JSON for approval.
+description: "Use when a shot needs a storyboard before anything is built, drawn or generated: splitting a shot into cuts with composition, acting, camera move, sound and seconds, and producing a Japanese-anime-style storyboard sheet (SVG) from JSON for approval. 絵コンテ（カット割り、構図、カメラワーク、秒数）を作って承認を取る時。"
+license: MIT
+compatibility: "Python 3 with NumPy (script uses the standard library only); run from the skill folder"
+metadata:
+  family: cinematographer
 ---
 
 # 絵コンテ: 何を撮るかを固定する

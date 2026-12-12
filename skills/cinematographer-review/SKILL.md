@@ -1,6 +1,10 @@
 ---
 name: cinematographer-review
-description: Use when a generated or rendered take must be judged before delivery: contact sheet against the gray-box, identity, horizon and camera path, timing within one frame, stiffness, leftover clay look, style and framing, and deciding which department to return to and what single thing to change.
+description: "Use when a generated or rendered take must be judged before delivery: contact sheet against the gray-box, identity, horizon and camera path, timing within one frame, stiffness, leftover clay look, style and framing, and deciding which department to return to and what single thing to change. 検査: テイクの合否と、戻る部門、変える一点。"
+license: MIT
+compatibility: "Python 3 with Pillow for the contact sheet; run from the skill folder"
+metadata:
+  family: cinematographer
 ---
 
 # 検査: 白模型と並べて見る
@@ -33,7 +37,7 @@ description: Use when a generated or rendered take must be judged before deliver
 | 様式 | リムライト、ティール＆オレンジ、フレア、ブルームがない | `cinematographer-look`（数値と現象の言葉に直す） |
 | 構図 | 主題が 1.43:1 の枠の中 | `cinematographer-camera` |
 
-タイミングを測る道具はまだ同梱していない。必要になった時に作る。
+タイミングを測る道具はまだ同梱していない。必要になった時に作る。ずれていればキューをずらす。
 方法は、白模型と生成のフレーム差分（動きの量）の曲線の相互相関。それまでは一覧画の同じコマを見比べる。
 
 ## 直し方の報告

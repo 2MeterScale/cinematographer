@@ -1,6 +1,9 @@
 ---
 name: cinematographer-direction
-description: Use when a short cinematic shot or film clip is requested and the event, start and end state, duration and style are not yet fixed, when a request says only 'cinematic' or 'Nolan style', or when a director's or cinematographer's look has to be turned into numbers before storyboarding.
+description: "Use when a short cinematic shot or film clip is requested and the event, start and end state, duration and style are not yet fixed, when a request says only 'cinematic' or 'Nolan style', or when a director's or cinematographer's look has to be turned into numbers before storyboarding. 演出: 「映画っぽく」「ノーラン風」を、出来事と数値に直す。"
+license: MIT
+metadata:
+  family: cinematographer
 ---
 
 # 演出: このショットで何が起きるか

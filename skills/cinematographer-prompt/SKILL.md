@@ -1,6 +1,9 @@
 ---
 name: cinematographer-prompt
-description: Use when writing the text prompt for a reference-video generation (Seedance via Runway or similar): reference roles, one-sentence summary, gap-free timeline from the storyboard, Look paragraph, consistency line, and what to leave out.
+description: "Use when writing the text prompt for a reference-video generation (Seedance via Runway or similar): reference roles, one-sentence summary, gap-free timeline from the storyboard, Look paragraph, consistency line, and what to leave out. 参照動画からの生成プロンプトの書き方（参照の役割、タイムライン、否定を並べない）。"
+license: MIT
+metadata:
+  family: cinematographer
 ---
 
 # プロンプト: 生成に渡す文章

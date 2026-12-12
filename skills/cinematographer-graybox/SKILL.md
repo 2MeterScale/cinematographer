@@ -1,11 +1,15 @@
 ---
 name: cinematographer-graybox
-description: Use when building the Blender gray-box (clay previs) of a shot that a video model will restyle: scene shapes, gray values, Workbench GPU rendering, 24 fps at the storyboard's length, and the first, middle and last check frames.
+description: "Use when building the Blender gray-box (clay previs) of a shot that a video model will restyle: scene shapes, gray values, Workbench GPU rendering, 24 fps at the storyboard's length, and the first, middle and last check frames. 美術・白模型: 形、芝居、カメラ、尺だけの灰色の動画を Blender で作る時。"
+license: MIT
+compatibility: "Blender 4.1+ with a GPU; install the sibling skills cinematographer-camera and cinematographer-acting in the same parent folder"
+metadata:
+  family: cinematographer
 ---
 
 # 美術・白模型: 場面の形と灰色の描画
 
-> 同梱: `scripts/blender_build.py`（ショット JSON から Blender の場面を組み、Rain、モーキャプ、髪のばね、カメラを入れる参照実装。`cinematographer-camera` と `cinematographer-acting` のスクリプトを読む）。**描画の経路は Cycles + HDRI で、下の白模型（Workbench）モードはまだ実装されていない。** 白模型は、この手順どおりに Blender で組むか、このスクリプトに足す。
+> 同梱: `scripts/blender_build.py`（ショット JSON から Blender の場面を組み、Rain、モーキャプ、髪のばね、カメラを入れる参照実装。`cinematographer-camera` と `cinematographer-acting` のスクリプトを読む）。**描画の経路は Cycles + HDRI で、下の白模型（Workbench）モードはまだ実装されていない。** 白模型は、この手順どおりに Blender で組むか、このスクリプトに足す（足すもの: ショット JSON に `graybox` ブロック（解像度、灰色 3 段の値、セーフフレームの比率）、`--graybox` で Workbench を使い HDRI、質感、霞、Cycles の設定を通らず、人物の材質を白い粘土に差し替える）。
 
 | | |
 |---|---|

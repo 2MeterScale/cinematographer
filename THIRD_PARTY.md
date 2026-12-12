@@ -29,6 +29,6 @@ them on the user's own machine. Each item stays under its owner's licence; check
 
 ## Tools the scripts call (not bundled)
 
-Blender (GPL), ffmpeg, Python with NumPy and Pillow. Install them from their own distributions.
+Blender (GPL), ffmpeg, Python with NumPy and Pillow (SciPy for `film_look.py`, OpenEXR for `develop.py`). Install them from their own distributions.
 
 The names Runway, Seedance, Blender, Kodak, IMAX and others belong to their owners. This project is not affiliated with them.

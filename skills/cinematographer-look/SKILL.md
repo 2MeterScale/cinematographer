@@ -1,6 +1,9 @@
 ---
 name: cinematographer-look
-description: Use when deciding what a generated shot should look like: the single reference image (clothes, hair, build, place), the Look paragraph, turning a style's numbers into photographic phenomena, or when output looks like a game or an advert (teal and orange, flare, rim light, bloom).
+description: "Use when deciding what a generated shot should look like: the single reference image (clothes, hair, build, place), the Look paragraph, turning a style's numbers into photographic phenomena, or when output looks like a game or an advert (teal and orange, flare, rim light, bloom). ルック: 基準画一枚と見た目の段落を決める。生成がゲームや広告に見える時。"
+license: MIT
+metadata:
+  family: cinematographer
 ---
 
 # ルック: 基準画と見た目の言葉

@@ -1,6 +1,10 @@
 ---
 name: cinematographer-acting
-description: Use when a figure in a Blender previs must move like a person: retargeting CMU mocap BVH onto the Rain (CloudRig) rig, adding hair and cloth lag with spring chains, checking turn timing and ground contact, or fetching a rigged character and mocap clips.
+description: "Use when a figure in a Blender previs must move like a person: retargeting CMU mocap BVH onto the Rain (CloudRig) rig, adding hair and cloth lag with spring chains, checking turn timing and ground contact, or fetching a rigged character and mocap clips. 芝居: モーキャプの流用、髪と布の遅れ、振り返りの時刻。"
+license: MIT
+compatibility: "Blender 4.1+ for the bpy scripts; Python 3 with NumPy for the math; install the sibling skill cinematographer-camera in the same parent folder"
+metadata:
+  family: cinematographer
 ---
 
 # 芝居: 人物の動き
@@ -16,7 +20,7 @@ description: Use when a figure in a Blender previs must move like a person: reta
 | ユーザーの承認 | なし |
 
 白模型の人物は、動きの正しさがそのまま生成に写る。体はモーキャプ、髪と布はばねで付ける。
-**REQUIRED BACKGROUND:** `blender-core` と `blender-animation`。
+**背景:** Blender のシーンとアニメーションの一般の手順（別のスキルがあれば先に読む）。
 
 ## 手順
 - **体。** `subject.motion` に CMU の BVH（`references/assets.md`、利用自由）と使う区間を書く。`blender_mocap.py` が Rain の FK
