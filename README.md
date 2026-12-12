@@ -12,6 +12,8 @@ Each department is a skill of its own, so you can use one alone (for example `ci
 
 Each skill is a folder with a `SKILL.md` (Agent Skills format). Install all twelve folders side by side in one skills directory: some scripts read the sibling skills by relative path. Keep the real files in one place and link to them.
 
+Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
+
 | Harness | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
